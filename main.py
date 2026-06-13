@@ -23,7 +23,7 @@ opcion = st.sidebar.selectbox(
 # Definir las rutas exactas según los nombres reales de tus archivos
 # Asumiendo que están dentro de la carpeta "dashboards"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DASHBOARDS_DIR = os.path.join(BASE_DIR, "dashboards")
+DASHBOARDS_DIR = os.path.join(BASE_DIR, "dashboard")
 
 if opcion == "Tendencia y Radar":
     ruta_script = os.path.join(DASHBOARDS_DIR, "nuevo.py")
